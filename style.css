@@ -1,0 +1,229 @@
+/* THE MAGIC SMOOTH SCROLL */
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+/* 1. GLOBAL STYLES (The Blush Pink Background) */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #333333; /* Dark gray for easy reading */
+    background-color: #FDF2F4; /* Soft Blush Pink */
+    margin: 0;
+    padding: 0;
+}
+
+/* Centers the content and keeps it from touching the edges */
+header, section, footer {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 40px 20px;
+}
+
+/* 2. HEADER STYLES (The Burgundy Accents) */
+header {
+    text-align: center;
+    border-bottom: 3px solid #8A1C31; /* Burgundy divider line */
+}
+
+header h1 {
+    margin-bottom: 5px;
+    color: #6B1D2A; /* Deep Burgundy */
+    font-size: 2.5em;
+}
+
+header p {
+    color: #8A1C31; /* Lighter Burgundy for the subtitle */
+    font-style: italic;
+}
+
+/* Section Headings */
+h2 {
+    color: #6B1D2A; /* Deep Burgundy */
+    text-align: center;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    font-size: 1.5em;
+}
+
+/* 3. IMAGE GALLERY STYLES */
+.image-gallery {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.image-card {
+    background: #FFFFFF; /* Crisp white to stand out against the pink */
+    padding: 15px;
+    border-radius: 12px; /* Slightly rounder corners for a softer look */
+    box-shadow: 0 6px 12px rgba(138, 28, 49, 0.1); /* A very faint burgundy shadow */
+    width: 260px;
+    text-align: center;
+    transition: transform 0.3s ease; /* Prep for a cool hover effect! */
+}
+
+/* Minimal Interactivity: The cards lift up when you hover over them! */
+.image-card:hover {
+    transform: translateY(-5px); 
+}
+
+.image-card h3 {
+    color: #6B1D2A; /* Deep Burgundy */
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+
+.image-card p {
+    color: #555555;
+    font-size: 0.9em;
+}
+
+.image-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+/* 4. FOOTER STYLES */
+footer {
+    text-align: center;
+    margin-top: 40px;
+    color: #8A1C31; /* Burgundy text */
+    border-top: 3px solid #8A1C31; /* Burgundy divider line */
+    padding-top: 20px;
+}
+
+a {
+    color: #8A1C31; /* Burgundy links */
+    text-decoration: none;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #6B1D2A; /* Gets darker when hovered */
+    text-decoration: underline;
+}
+/* 5. PROFILE PICTURE STYLES */
+.profile-pic {
+    display: block; /* This is required for the margin trick to work */
+    margin: 25px auto; /* "auto" on the left and right is the CSS magic trick to center an image! */
+    width: 200px;
+    height: 200px;
+    object-fit: cover; /* Ensures the photo doesn't stretch or squish */
+    object-position: center top;
+    border-radius: 50%; /* This turns the square photo into a perfect circle */
+    border: 4px solid #8A1C31; /* Adds a beautiful burgundy frame */
+    box-shadow: 0 4px 8px rgba(138, 28, 49, 0.2); /* Adds a soft pinkish shadow */
+}
+/* 6. NAVIGATION BAR STYLES */
+.navbar {
+    background-color: #6B1D2A; /* Deep Burgundy */
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.navbar a {
+    color: #FDF2F4; /* Blush pink/white text */
+    text-decoration: none;
+    margin: 0 20px; /* Space between the links */
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    transition: color 0.3s ease;
+}
+
+/* Minimal interactivity: The links turn bright pink when you hover! */
+.navbar a:hover {
+    color: #FFB6C1; /* Light pink */
+}
+/* 7. RESUME BUTTON STYLES */
+.resume-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 12px 30px;
+    background-color: #6B1D2A; /* Deep Burgundy */
+    color: #FDF2F4; /* Blush Pink/White text */
+    text-decoration: none;
+    border-radius: 50px; /* This makes it a smooth "pill" shape */
+    font-weight: bold;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 0.9em;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 6px rgba(138, 28, 49, 0.2); /* Soft burgundy shadow */
+}
+
+/* Minimal Interactivity: The button lifts and lightens when hovered! */
+.resume-btn:hover {
+    background-color: #8A1C31; /* Lighter Burgundy */
+    transform: translateY(-3px); /* Lifts up slightly */
+    box-shadow: 0 6px 12px rgba(138, 28, 49, 0.3); /* Shadow gets deeper */
+}
+/* 8. WORK EXPERIENCE STYLES */
+.experience-container {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+.experience-card {
+    background: #FFFFFF;
+    padding: 25px 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 6px rgba(138, 28, 49, 0.05);
+    margin-bottom: 25px;
+    border-left: 4px solid #6B1D2A; /* The minimalist burgundy accent line */
+    transition: transform 0.3s ease;
+}
+
+/* Minimal interactivity: Cards shift slightly to the right on hover */
+.experience-card:hover {
+    transform: translateX(5px); 
+}
+
+/* Puts the Job Title on the left and the Date on the right */
+.exp-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap; /* Ensures it stacks nicely on mobile phones */
+    margin-bottom: 5px;
+}
+
+.exp-header h3 {
+    color: #333333;
+    margin: 0;
+    font-size: 1.2em;
+}
+
+.exp-date {
+    color: #8A1C31; /* Lighter Burgundy */
+    font-size: 0.9em;
+    font-weight: bold;
+    font-style: italic;
+}
+
+.experience-card h4 {
+    color: #6B1D2A; /* Deep Burgundy for the company name */
+    margin-top: 0;
+    margin-bottom: 15px;
+    font-size: 1em;
+    font-weight: normal;
+}
+
+/* Clean, easy-to-read bullet points */
+.experience-card ul {
+    margin: 0;
+    padding-left: 20px;
+    color: #555555;
+}
+
+.experience-card li {
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
