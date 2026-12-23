@@ -228,3 +228,125 @@ a:hover {
     margin-bottom: 8px;
     line-height: 1.5;
 }
+/* SKILLS SECTION */
+#skills {
+    background-color: #ffffff;
+    border-radius: 12px;
+    padding: 40px;
+    margin: 40px auto;
+    max-width: 900px;
+    box-shadow: 0 4px 12px rgba(138, 28, 49, 0.08);
+}
+
+#skills h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.skills-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.skill-category h3 {
+    color: #6B1D2A;
+    font-size: 1.1em;
+    margin-bottom: 15px;
+    border-bottom: 2px solid #FDF2F4;
+    padding-bottom: 8px;
+}
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.tag {
+    background-color: #FDF2F4;
+    color: #6B1D2A;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.85em;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+/* Minimal interactivity: Tags lift and darken on hover */
+.tag:hover {
+    background-color: #6B1D2A;
+    color: #FDF2F4;
+    transform: translateY(-2px);
+}
+
+/* MORE PROJECTS SECTION */
+.more-projects {
+    max-width: 900px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.more-projects h2 {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.project-links-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+}
+
+.project-link-card {
+    display: block;
+    text-decoration: none;
+    background: #ffffff;
+    border: 2px solid #eee;
+    border-radius: 12px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.project-link-card:hover {
+    border-color: #8A1C31;
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(138, 28, 49, 0.12);
+}
+
+.project-link-card h3 {
+    color: #6B1D2A;
+    margin-bottom: 10px;
+    font-size: 1.2em;
+}
+
+.project-link-card p {
+    color: #555;
+    font-size: 0.95em;
+    margin-bottom: 20px;
+}
+
+.link-arrow {
+    color: #8A1C31;
+    font-weight: bold;
+    font-size: 0.9em;
+    letter-spacing: 1px;
+    transition: letter-spacing 0.3s ease;
+}
+
+.project-link-card:hover .link-arrow {
+    letter-spacing: 3px; /* Subtle arrow stretch on hover */
+}
+/* MOBILE NAVIGATION FIX */
+@media (max-width: 600px) {
+    .navbar {
+        flex-wrap: wrap; /* Allows links to drop to the next line */
+        gap: 10px; /* Adds space between wrapped links */
+        padding: 15px 10px;
+    }
+
+    .navbar a {
+        margin: 0 10px; /* Reduces space between links on mobile */
+        font-size: 0.8em; /* Makes text slightly smaller on phones */
+    }
+}
